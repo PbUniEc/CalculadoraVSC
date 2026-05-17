@@ -1,0 +1,171 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eef1ef;
+}
+
+/* HEADER */
+
+header{
+    background: linear-gradient(to right, #0d7a3d, #1fa15a);
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+header h1{
+    margin: 0;
+    font-size: 50px;
+}
+
+header p{
+    margin-top: 15px;
+    font-size: 22px;
+}
+
+/* SECCIONES */
+
+section{
+    width: 80%;
+    margin: 35px auto;
+    background-color: white;
+
+    border-radius: 20px;
+
+    padding: 40px;
+
+    text-align: center;
+
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.15);
+}
+
+section h2{
+    color: #0d7a3d;
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+section h3{
+    color: #0d7a3d;
+    margin-top: 40px;
+    font-size: 35px;
+}
+
+section p{
+    font-size: 22px;
+    line-height: 35px;
+}
+
+/* LINEA */
+
+.linea{
+    width: 80px;
+    height: 4px;
+    background-color: #1fa15a;
+    margin: auto;
+    margin-bottom: 25px;
+    border-radius: 10px;
+}
+
+/* HABILIDADES */
+
+.habilidades{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.habilidad{
+    border: 2px solid #73c68d;
+    padding: 18px 30px;
+    border-radius: 12px;
+    font-size: 22px;
+    transition: 0.3s;
+}
+
+.habilidad:hover{
+    background-color: #1fa15a;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* CALCULADORA */
+
+.calculadora{
+    width: 500px;
+}
+
+#pantalla{
+    width: 90%;
+    height: 60px;
+
+    font-size: 30px;
+
+    margin-bottom: 25px;
+
+    text-align: right;
+
+    padding-right: 15px;
+
+    border-radius: 12px;
+
+    border: 2px solid #73c68d;
+}
+
+/* BOTONES */
+
+.botones{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+button{
+    height: 70px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    font-size: 26px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover{
+    transform: scale(1.05);
+}
+
+/* BOTONES NORMALES */
+
+.botones button{
+    background-color: white;
+    border: 2px solid #dcdcdc;
+}
+
+/* OPERADORES */
+
+.operador{
+    background-color: #40b96f !important;
+    color: white;
+}
+
+/* IGUAL */
+
+.igual{
+    background-color: #0d7a3d !important;
+    color: white;
+}
+
+/* LIMPIAR */
+
+.limpiar{
+    margin-top: 25px;
+    width: 100%;
+    background-color: #dc3545;
+    color: white;
+}

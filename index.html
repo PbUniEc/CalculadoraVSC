@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Personal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO -->
+
+    <header>
+
+        <h1>Pablo Andres Yazuma Suarez</h1>
+
+        <p>
+            Estudiante de Ingeniería en Software - UNIVERSIDAD UNIANDES
+        </p>
+
+    </header>
+
+    <!-- SOBRE MI -->
+
+    <section class="sobre-mi">
+
+        <h2>Datos Sobre mí</h2>
+
+        <div class="linea"></div>
+
+        <p>
+            Soy estudiante de Ingeniería en Software apasionado por la tecnología y el desarrollo web. 
+            Me gusta aprender nuevas herramientas de programación, crear proyectos innovadores y mejorar mis habilidades cada día. 
+            Entre mis intereses están el diseño de páginas web, las bases de datos y el desarrollo de aplicaciones.
+        </p>
+
+        <h3>Mis habilidades</h3>
+
+        <div class="linea"></div>
+
+        <div class="habilidades">
+
+            <div class="habilidad">HTML Y CSS</div>
+
+            <div class="habilidad">JavaScript</div>
+
+            <div class="habilidad">C#</div>
+
+        </div>
+
+    </section>
+
+    <!-- CALCULADORA -->
+
+    <section class="calculadora">
+
+        <h2>Calculadora</h2>
+
+        <div class="linea"></div>
+
+        <input type="text" id="pantalla" readonly>
+
+        <div class="botones">
+
+            <button onclick="agregar('7')">7</button>
+            <button onclick="agregar('8')">8</button>
+            <button onclick="agregar('9')">9</button>
+            <button class="operador" onclick="agregar('/')">÷</button>
+
+            <button onclick="agregar('4')">4</button>
+            <button onclick="agregar('5')">5</button>
+            <button onclick="agregar('6')">6</button>
+            <button class="operador" onclick="agregar('*')">×</button>
+
+            <button onclick="agregar('1')">1</button>
+            <button onclick="agregar('2')">2</button>
+            <button onclick="agregar('3')">3</button>
+            <button class="operador" onclick="agregar('-')">−</button>
+
+            <button onclick="agregar('0')">0</button>
+            <button onclick="agregar('.')">.</button>
+            <button class="operador" onclick="agregar('+')">+</button>
+            <button class="igual" onclick="calcular()">=</button>
+
+        </div>
+
+        <button class="limpiar" onclick="limpiarPantalla()">
+            Limpiar
+        </button>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
